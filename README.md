@@ -1,8 +1,7 @@
 # Market-Skill / BTS SN Curriculum Alignment
 
-Code and data accompanying the article submitted to the *Journal of
-Computer Science and Technology (JCS&T)*: "Decoupled Multilingual Skill
-Extraction and Semantic Alignment for Curriculum–Industry Gap Detection".
+Code and data accompanying the research article 
+"Decoupled Multilingual Skill Extraction and Semantic Alignment for Curriculum–Industry Gap Detection" (manuscript in preparation).
 
 **Methodological transparency note**: in addition to the final pipeline,
 this repository includes the diagnostic scripts and earlier attempts
